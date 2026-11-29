@@ -1,7 +1,7 @@
 +++
 title = "Now"
 date = "2017-05-02T22:05:42+01:00"
-description = "Welcome to my [now page](https://nownownow.com/about), inspired by Derek Sivers and the [IndieWeb](https://indieweb.org/). Here you can find out what I’m focusing on right now, or at least what I *was* up to at certain moments in my life. "
+description = "Welcome to my now page, inspired by Derek Sivers and the IndieWeb. Here you can find out what I’m focusing on right now, or at least what I *was* up to at certain moments in my life."
 slug = "now"
 +++
 

@@ -4,7 +4,7 @@ date: 2024-09-26T11:26:14+01:00
 draft: false
 slug: "testimonials"
 layout: "page"
-description: ""
+description: "Some of the kind things my clients have said about working together."
 ---
 
 > “I’ve worked with Harry for over 15 years. He’s a rare breed, pairing an impeccable eye for design with deep technical knowledge. A true collaborator, he makes every project a pleasure and will bring your brand or business to life. I value his ideas and insights immensely.”

@@ -3,7 +3,7 @@ title: "Slashes"
 date: 2024-06-04T12:24:43+01:00
 draft: false
 slug: "slashes"
-description: ""
+description: "A list of all the slash pages found on this site"
 layout: page
 ---
 
