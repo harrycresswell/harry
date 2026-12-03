@@ -8,7 +8,7 @@ slug: "december-2026"
 
 It’s good to be back having missed November’s issue! 
 
-Feeling a little rusty after three weeks off though, I must say. Patience, I’m telling myself, is the key. I’ll find the rhythm again soon enough.
+Feeling a little rusty after three weeks off though, I must admit. Patience, I’m telling myself, is the key. I’ll find the rhythm again soon enough.
 
 As per usual, here are my highlights from the past month, a few good links from around the web and what I have planned for the month ahead.
 
