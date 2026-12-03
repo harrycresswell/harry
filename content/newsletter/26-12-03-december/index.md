@@ -20,7 +20,7 @@ Some of my highlights include:
 
 [Chichu Art Museum](https://benesse-artsite.jp/en/art/chichu.html) on Naoshima island. The building itself is as impressive as the artwork inside. Designed by Japanese architect [Tadao Ando](https://en.wikipedia.org/wiki/Tadao_Ando), it’s almost entirely underground and lit only by natural light.
 
-The remarkable [Teshima Art Museum](https://archeyes.com/teshima-art-museum-ryue-nishizawa-rei-naito/). One of the most peaceful art installations I think I’ve ever been too. You become completely present as you admire the thousands of tiny water droplets that move around the floor beneath your feet.
+The remarkable [Teshima Art Museum](https://archeyes.com/teshima-art-museum-ryue-nishizawa-rei-naito/). One of the most peaceful art installations I think I’ve ever been too. You become completely present in the space as you admire the thousands of tiny water droplets moving around the floor beneath your feet.
 
 Hiking from our doorstep at [Auberge Hida No Mori](https://www.hidanomori.jp/english). An exceptional place to stay on the edge of the forest outside Takayama in the Gifu Prefecture.
 
