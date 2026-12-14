@@ -36,6 +36,7 @@
         <label style="display:none" for="hp_field">Don’t fill this out if you're human:</label>
         <input style="display:none" type="text" id="hp_field" name="hp_field" autocomplete="off" tabindex="-1">
       </div>
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAGbjFfWC0k_Af7Ai"></div>
       <div>
         <label class="visually-hidden" for="subscribe">{{ with .Params.signup_button_text }}{{ . }}{{ else }}Subscribe{{ end }}</label>
         <button form="sib-form" class="w-full" id="subscribe" name="subscribe" type="submit" value="{{ with .Params.signup_button_text }}{{ . }}{{ else }}Subscribe{{ end }}">Subscribe</button>

@@ -16,6 +16,8 @@ From this website, I collect the name and email address of those who sign up for
 
 Similarly, **this website does not use analytics** of any kind to track visitors, however I do use [Google Search Console](https://search.google.com/search-console/) for measuring traffic from Google Search to my site.
 
+This website also uses [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) to prevent bots from subscribing to the newsletter. Please refer to the [Turnstile Privacy Addendum](https://www.cloudflare.com/en-gb/turnstile-privacy-policy/) for information on the data collected by Cloudflare.
+
 ## What I do with data
 
 The data I collect via my newsletter sign up form is stored in my [Brevo](https://www.brevo.com/) account and used for the sole purpose of sending newsletters.  I only email people who have genuinely signed up to receive my newsletters. I have no intention of selling your information to any third party data brokers.

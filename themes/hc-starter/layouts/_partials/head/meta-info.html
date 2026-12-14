@@ -1,5 +1,8 @@
+{{/* Preconnet scripts */}}
+<link rel="preconnect" href="https://challenges.cloudflare.com" />
+
 <meta name="title" content="{{ if .IsHome -}}{{ .Site.Title }} &middot; {{ $.Site.Params.strapline }}{{- else -}}{{ .Title }} &middot; {{ .Site.Title }} {{- end }}">
-<!-- Descriptions -->
+{{/*  <!-- Descriptions -->  */}}
 <meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
 {{ with .Params.keywords  }}
   {{ $items := delimit . ", " }}
@@ -8,7 +11,7 @@
   <meta name="keywords" content="{{ .Site.Params.keywords | lower }}">
 {{ end }}
 
-<!-- Open Graph / Facebook -->
+{{/*  <!-- Open Graph / Facebook -->  */}}
 <meta property="og:title" content="{{ if .IsHome -}}{{ .Site.Title }} &middot; {{ $.Site.Params.strapline }}{{- else -}}{{ .Title }} &middot; {{ .Site.Title }} {{- end }}">
 <meta property="og:description" content="{{ with .Params.Description }}{{ . }}{{ else }}{{ $.Site.Params.Description }}{{ end }}">
 <meta property="og:site_name" content="{{ if .IsHome -}}{{ .Site.Title }} &middot; {{ $.Site.Params.strapline }}{{- else -}}{{ .Title }} &middot; {{ .Site.Title }} {{- end }}">
@@ -16,14 +19,14 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:image" content="{{ .Site.BaseURL }}{{ with .Site.Params.card_image }}{{ . }}{{ else }}img/apple-touch-icon.png{{ end }}">
 
-<!-- if featured image exists in file frontmatter, use for open graph data -->
+{{/*  <!-- if featured image exists in file frontmatter, use for open graph data -->  */}}
 {{ if isset .Params "feature" }}
   <meta property="og:image" content="{{ .Params.feature }}">
-<!-- else if no image in frontmatter, and sections are not equal to articles or notes, then display image --> 
+{{/*  <!-- else if no image in frontmatter, and sections are not equal to articles or notes, then display image -->   */}}
 {{ else }}
 <meta property="og:image" content="https://res.cloudinary.com/harrycresswell/image/upload/v1634728990/hc/harrycresswell-og-image.png">
 {{ end }}
-<!-- Twitter -->
+{{/*  <!-- Twitter -->  */}}
 {{ if not .Site.Params.Twitter.hide }}
   <meta property="twitter:card" content="summary">
   <meta property="twitter:url" content="{{ .Permalink }}">
@@ -33,40 +36,40 @@
     <meta property="twitter:site" content="{{ . }}">
     <meta property="twitter:creator" content="{{ . }}">
   {{ end }}
-  <!-- if featured image exists in file frontmatter, use for open graph data -->
+  {{/*  <!-- if featured image exists in file frontmatter, use for open graph data -->  */}}
   {{ if isset .Params "feature" }}
     <meta property="twitter:image" content="{{ .Params.feature }}">
-  <!-- else if no image in frontmatter, and sections are not equal to articles or notes, then display image --> 
+  {{/*  <!-- else if no image in frontmatter, and sections are not equal to articles or notes, then display image -->   */}}
   {{ else }}
     <meta property="twitter:image" content="https://res.cloudinary.com/harrycresswell/image/upload/v1634728990/hc/harrycresswell-og-image.png">
   {{ end }}
 {{ end }}
 
-<!-- Indexing pages -->
+{{/*  <!-- Indexing pages -->  */}}
 {{ if eq hugo.Environment "development" }}
-  <!-- No Search Engines -->
+  {{/*  <!-- No Search Engines -->  */}}
   <meta name="robots" content="noindex,nofollow" />
-  <!-- Google Specific -->
+  {{/*  <!-- Google Specific -->  */}}
   <meta name="googlebot" content="noindex,nofollow" />
 {{ else if ne .Params.noindex true }}
-  <!-- All Search Engines -->
+  {{/*  <!-- All Search Engines -->  */}}
   <meta name="robots" content="index,follow" />
-  <!-- Google Specific -->
+  {{/*  <!-- Google Specific -->  */}}
   <meta name="googlebot" content="index,follow" />
 {{ else }}
-  <!-- All Search Engines -->
+  {{/*  <!-- All Search Engines -->  */}}
   <meta name="robots" content="noindex">
-  <!-- Google Specific -->
+  {{/*  <!-- Google Specific -->  */}}
   <meta name="googlebot" content="noindex" />
 {{ end }}
 
-<!-- Pinterest Verification -->
+{{/*  <!-- Pinterest Verification -->  */}}
 <meta name="p:domain_verify" content="c60dc1e9be844be29f0fb5525b9afe6f"/>
-<!-- Google Verification -->
+{{/*  <!-- Google Verification -->  */}}
 <meta name="google-site-verification" content="9G-wiIrmxQgDxbcs3a3xPW--q3Mxb1VGFN7BsEfJdDk" />
-<!-- Disable save to Pintrest button on images -->
+{{/*  <!-- Disable save to Pintrest button on images -->  */}}
 <meta name="pinterest" content="nopin" />
-<!-- Me -->    
+{{/*  <!-- Me -->      */}}
 {{ with .Site.Params.author.name }}
   <meta name="author" content="{{ . }}">
 {{ end }}
@@ -76,20 +79,21 @@
 {{ with .Site.Params.author.linkedin }}
   <link href="{{ . }}" rel="me">
 {{ end }}
-<!-- We are Humans -->
+
+{{/*  <!-- We are Humans -->  */}}
 <link rel="author" href="/humans.txt" />
 <link rel="human-json" href="/human.json">
-<!-- canonical link tag -->
+{{/*  <!-- canonical link tag -->  */}}
 <link rel="canonical" href="{{ .Permalink }}">
-<!-- IndieCert -->
+{{/*  <!-- IndieCert -->  */}}
 <link rel="webmention" href="https://webmention.io/harrycresswell.com/webmention" />
 <link rel="pingback" href="https://webmention.io/harrycresswell.com/xmlrpc" />
-<!-- Icons -->
+{{/*  <!-- Icons -->  */}}
 <link rel="apple-touch-icon" href="{{ .Site.BaseURL }}img/apple-touch-icon.png" sizes="180x180">
 <link rel="icon" href="{{ .Site.BaseURL }}img/favicon-32x32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="{{ .Site.BaseURL }}img/favicon-16x16.png" sizes="16x16" type="image/png">
 <link rel="shortcut icon" href="{{ .Site.BaseURL }}img/favicon.ico" type="image/x-icon">
-<!-- RSS -->
+{{/*  <!-- RSS -->  */}}
 {{ with .OutputFormats.Get "rss" -}}
   {{ printf `<link rel="%s" type="%s" href="%s" title="%s" />` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
 {{ end -}}

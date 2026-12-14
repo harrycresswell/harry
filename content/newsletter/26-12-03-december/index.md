@@ -22,7 +22,7 @@ Some of my highlights include:
 
 The remarkable [Teshima Art Museum](https://archeyes.com/teshima-art-museum-ryue-nishizawa-rei-naito/). One of the most peaceful art installations I think I’ve ever been too. You become completely present in the space as you admire the thousands of tiny water droplets moving around the floor beneath your feet.
 
-Hiking from our doorstep at [Auberge Hida No Mori](https://www.hidanomori.jp/english). An exceptional place to stay on the edge of the forest outside Takayama in the Gifu Prefecture.
+Hiking from our doorstep at [Auberge Hida No Mori](https://www.hidanomori.jp/english). An exceptional place to stay on the edge of the forest just outside Takayama in the Gifu Prefecture.
 
 The views of Mt Fuji from [Lake Kawaguchi](https://en.wikipedia.org/wiki/Lake_Kawaguchi). It’s busy with tourists, as you might expect, but well worth hiring a bike or driving around the lake, stopping ever so often to take in the view from a new perspective.
 
