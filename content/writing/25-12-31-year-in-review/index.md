@@ -24,7 +24,7 @@ I have a couple of retainer clients that I’ve built a strong relationship with
 
 As freelancer, these are the type of clients I look for. Ongoing work, a motivated team, great communication, invoices paid on time. These clients keep my business afloat, so I’m extremely grateful for their ongoing commitment and trust in me to deliver. If this sounds like your company and you need web design/development help in the new year, then I’d love to hear from you.
 
-Outside of client commitments, my focus has been on couple of projects. First is [ERYN](https://studioeryn.com/), my web development agency website. Which I decided to put more time into to better articulate the services I offer. I plan to launch a v2 of the website in the new year. The second project is [Practical Hugo](https://practicalhugo.com/), the Hugo course I’ve been working on for some time now. Following a couple of rewrites, I’m pleased to say that the first season is now ready to go. All that’s left to do is figure out some kind of launch strategy. 
+Outside of client commitments, my focus has been on couple of projects. First is my web development agency website, which I decided to put more time into to better articulate the services I offer. I plan to launch a v2 of the website in the new year. The second project is [Practical Hugo](https://practicalhugo.com/), the Hugo course I’ve been working on for some time now. Following a couple of rewrites, I’m pleased to say that the first season is now ready to go. All that’s left to do is figure out some kind of launch strategy. 
 
 ### Personal site and newsletter
 

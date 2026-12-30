@@ -52,7 +52,7 @@ Michelle Barker on [Creating CSS Theme Variables from a JS file](https://css-irl
 
 ## What I’m up to in May
 
-- Working on Practical Hugo and Eryn.
+- Working on Practical Hugo and my studio site.
 - Various client projects
 - Attending Figma Config.
 - More skiing with my brother.

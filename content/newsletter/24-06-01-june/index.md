@@ -47,7 +47,7 @@ The results from the first ever [State of HTML survey](https://2023.stateofhtml.
 ## What I’m up to in June
 
 - Supporting England (and Germany) in the Euros.
-- Working on [Eryn](https://studioeryn.com/) and [Practical Hugo](https://practicalhugo.com/).
+- Working on my studio site and [Practical Hugo](https://practicalhugo.com/).
 - [IndieWeb](https://indieweb.org/)-ifying my personal site.
 - Various client projects.
 - Celebrating my 38th birthday.

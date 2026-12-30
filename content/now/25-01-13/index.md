@@ -12,13 +12,13 @@ These are the things I’m focusing my time and energy on right now.
 ## Building
 
 - [Practical Hugo](https://practicalhugo.com/), a project based course teaching you how to build websites with Hugo. 
-- [Eryn](https://studioeryn.com/), my studio website.
+- My studio website.
 - [cu.css](https://cu.harrycresswell.com), a lightweight CSS framework built with [CUBE CSS](https://cube.fyi/) and [Utopia](https://utopia.fyi/).
 
 ## Writing
 
 - The Practical Hugo curriculum. It’s taking me forever to write alongside work commitments, but I’ll get there eventually.
-- Copywriting the Eryn website. I figured it was about time to separate work and my personal website. That way I can write about whatever I want here.
+- Copywriting my studio website. I figured it was about time to separate work and my personal website. That way I can write about whatever I want here.
 
 ## Watching
 

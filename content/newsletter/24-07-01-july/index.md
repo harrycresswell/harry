@@ -53,7 +53,7 @@ Kevin Quirk in [Why Have a Personal Site Instead of Social Media?](https://kevqu
 - Celebrating my mums birthday in Warwickshire.
 - Spending a few nights in in Dorset for a friends wedding.
 - Reading In Plain Sight by Ross Coulthart.
-- Working on various client projects, my [personal site](https://harrycresswell.com/), [my studio site](https://studioeryn.com/) and [Practical Hugo](https://practicalhugo.com/).
+- Working on various client projects, my [personal site](https://harrycresswell.com/), [my studio site](https://harrycresswell.studio/) and [Practical Hugo](https://practicalhugo.com/).
 
 ## Thank you for reading
 

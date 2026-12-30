@@ -33,7 +33,7 @@ Reflection helps gives you a better perspective on things. It helps you become m
 
 ## How I write a review of my year
 
-I use the same format as James for my own review, it’s simple and works well, so I see no reason to change it. By review my progress, I aim to answer the following three questions:
+I use the same format as James for my own review, it’s simple and works well, so I see no reason to change it. By reviewing my progress, I aim to answer the following three questions:
 
 1. What went well this year?
 2. What didn’t go so well this year?

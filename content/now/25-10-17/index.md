@@ -14,7 +14,7 @@ Much of my client work right now is focused on UX/UI’ing the [AIN](https://www
 
 When not tackling client projects, the majority of my work hours are focused on [Practical Hugo](https://practicalhugo.com/). I haven’t set a launch date yet but we’re very close. I’m just tying up a few loose ends before publishing the first season.
 
-Once that’s wrapped up I plan to switch my focus back to launching the phase two of the [ERYN](https://studioeryn.com/) website.
+Once that’s wrapped up I plan to switch my focus back to launching the phase two of the ERYN website.
 
 ## Away from my desk
 

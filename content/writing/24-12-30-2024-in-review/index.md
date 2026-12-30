@@ -32,7 +32,7 @@ Some fiction, some non-fiction. Books about finance, physics and economics. Some
 
 ### Work
 
-This year has been my most successful year freelancing since setting up my business. A big part of that I owe to the help I’ve had from Rebekka and Ben. Right now I have a good mix of regular clients and a handful of projects already lined up 2025. There’s much still to do, such as launching [my studio website](https://studioeryn.com/). But things are heading in the direction I want them to, which is, without doubt, the most important thing.
+This year has been my most successful year freelancing since setting up my business. A big part of that I owe to the help I’ve had from Rebekka and Ben. Right now I have a good mix of regular clients and a handful of projects already lined up 2025. There’s much still to do, such as launching my studio website. But things are heading in the direction I want them to, which is, without doubt, the most important thing.
 
 Things haven’t been too bad for personal projects either. In January [I launched cu.css](/writing/introducing-cu-css/), the CSS starter I use for both client and personal projects. In recent years, I’ve been working hard to formalise my approach to designing and coding websites. *cu.css* has been a big part of this journey. Methodologies like CUBE CSS and Utopia – which *cu.css* is heavily based on – have not only helped me create leaner, more performant websites, but have also helped to remove the uncertainty around the way I want to be doing things. The result of which is becoming a more efficient and productive web developer.
 
@@ -93,7 +93,7 @@ All in all, 2024 has been a positive year and I’m happy with how it turned out
 
 I worked hard, but also took it at my own pace. I’ve tried to manage my expectations and let go of the mindset that I should always be achieving more. As a result, it’s been the first year in a while where I never felt too stressed. 
 
-I now realise how important it is to appreciate where you’re at in life, rather than constantly striving for more. When life it going well, acknowledge (or celebrate) it. It will help you realise that you’re doing ok.
+I now realise how important it is to appreciate where you’re at in life, rather than constantly striving for more. When life is going well, acknowledge (or celebrate) it. It will help you realise that you’re doing ok.
 
 Writing these reflections continues to be a great way to spot progress, however slow or insignificant it sometimes feels. Looking back over past years is also a great way to benchmark progress against yourself, instead of comparing yourself others. 
 

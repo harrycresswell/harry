@@ -11,6 +11,8 @@ layout: page
 
 ## 2026
 
+- Atlas of Unidentified Flying Objects: and Unidentified Anomalous Phenomena by Andy McGrillen
+- Passport to Magonia: from folklore to flying saucers by Jacques Vallee
 - The Vignelli Canon by Massimo Vignelli
 - The Power to Change by Chuck Chakrapani
 - The Siege by Ben Macintyre

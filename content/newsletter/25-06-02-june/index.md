@@ -47,7 +47,7 @@ I enjoyed reading Manu’s post [On browsers, AI and the web](https://manuelmore
 ## What I’m up to in June
 
 - Various client projects
-- Working on Practical Hugo and Eryn.
+- Working on Practical Hugo and my studio site.
 - Celebrating my birthday!
 - More skiing with my brother.
 

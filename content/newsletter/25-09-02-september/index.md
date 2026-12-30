@@ -74,7 +74,7 @@ Ignore AI summaries and go explore the good stuff by clicking those blue links b
 ## What I’m up to in September
 
 - Working on a few client commitments.
-- Working on Practical Hugo and ERYN.
+- Working on Practical Hugo and my studio site.
 - Running the Athens half marathon.
 - Taking some time off for holiday.
 

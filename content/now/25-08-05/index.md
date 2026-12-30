@@ -10,7 +10,7 @@ I’m in London at the minute. These are the things I’m focusing on right now.
 
 ## What I’m working on
 
-I’m in the process of moving my newsletter away from Mailchimp. Although the UX is terrible and forms are impossible to find, I have no major qualms with Mailchimp. I’m leaving because I’m looking for a [European alternative](https://european-alternatives.eu/) that would be suitable to use with my european clients. Something agency friendly with a partnership program, that we can use over at [ERYN](https://studioeryn.com/). [Brevo](https://www.brevo.com/) seems like a good fit for us.
+I’m in the process of moving my newsletter away from Mailchimp. Although the UX is terrible and forms are impossible to find, I have no major qualms with Mailchimp. I’m leaving because I’m looking for a [European alternative](https://european-alternatives.eu/) that would be suitable to use with my european clients. Something agency friendly with a partnership program, that we can use over at ERYN. [Brevo](https://www.brevo.com/) seems like a good fit for us.
 
 I’m spending a good bit of my days working on [Practical Hugo](https://practicalhugo.com/). This has become a far bigger project than I initially anticipated, but I think it will turn into the one I’m most proud of. I’m hoping to release the first part very soon. 
 
